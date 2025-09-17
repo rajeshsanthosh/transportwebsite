@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Transport  Website</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- Skip link for accessibility -->
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Header / Navigation -->
+    <header class="site-header" id="top">
+        <div class="container header-inner">
+            <a class="brand" href="#top" aria-label="Home">
+                <img src="images/logo.png" alt="" width="40" height="40" />
+                <span>Transport max</span>
+            </a>
+
+            <button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Open menu">
+                <span class="bar" aria-hidden="true"></span>
+                <span class="bar" aria-hidden="true"></span>
+                <span class="bar" aria-hidden="true"></span>
+            </button>
+
+            <nav class="nav" id="primary-nav" aria-label="Primary">
+                <ul class="nav-list">
+                    <li><a href="#hero">Home</a></li>
+                    <li class="has-dropdown">
+                        <button class="dropdown-toggle" aria-expanded="false">Services</button>
+                        <ul class="dropdown">
+                            <li><a href="#features">Web Design</a></li>
+                            <li><a href="#features">Branding</a></li>
+                            <li><a href="#features">SEO</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li class="has-dropdown">
+                        <button class="dropdown-toggle" aria-expanded="false">More</button>
+                        <ul class="dropdown">
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </li>
+                    <li><a class="btn btn-primary" href="#contact">Get Quote</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero / Carousel -->
+    <section class="hero" id="hero">
+        <div class="carousel" aria-roledescription="carousel">
+            <div class="carousel-track" role="group" aria-label="Slideshow">
+                <!-- Replace src with your images in /images -->
+                <div class="slide current" aria-roledescription="slide" aria-label="1 of 4">
+                    <img src="images/1.jpg" alt="Modern workspace with laptop" loading="eager">
+                    <div class="slide-caption">
+                        <h1 class="headline">Build something <span class="accent">Huge set of containers</span>.</h1>
+                        <p>Responsive, animated, and fast—right out of the box.</p>
+                        <a href="#features" class="btn btn-ghost">Explore Features</a>
+                    </div>
+                </div>
+                <div class="slide" aria-roledescription="slide" aria-label="2 of 4">
+                    <img src="images/2.jpg" alt="Team collaborating at a table" loading="lazy">
+                    <div class="slide-caption">
+                        <h1 class="headline">Smart design,<br>Transport parts.</h1>
+                        <p>Delightful micro-interactions that respect reduced-motion.</p>
+                    </div>
+                </div>
+                <div class="slide" aria-roledescription="slide" aria-label="3 of 4">
+                    <img src="images/3.jpg" alt="City skyline at sunset" loading="lazy">
+                    <div class="slide-caption">
+                        <h1 class="headline">Made each transport wheels.</h1>
+                        <p>Looks great on phones, tablets, and desktops.</p>
+                    </div>
+                </div>
+                <div class="slide" aria-roledescription="slide" aria-label="4 of 4">
+                    <img src="images/aa.jpg" alt="Designer sketching interface ideas" loading="lazy">
+                    <div class="slide-caption">
+                        <h1 class="headline">Your brand, elevated.</h1>
+                        <p>Customize colors, spacing, and components with variables.</p>
+                    </div>
+                </div>
+            </div>
+
+            <button class="control prev" aria-label="Previous slide" data-dir="-1">&#10094;</button>
+            <button class="control next" aria-label="Next slide" data-dir="1">&#10095;</button>
+
+            <div class="dots" role="tablist" aria-label="Choose slide">
+                <button class="dot active" role="tab" aria-selected="true" aria-controls="slide-1"
+                    data-index="0"></button>
+                <button class="dot" role="tab" aria-selected="false" aria-controls="slide-2" data-index="1"></button>
+                <button class="dot" role="tab" aria-selected="false" aria-controls="slide-3" data-index="2"></button>
+                <button class="dot" role="tab" aria-selected="false" aria-controls="slide-4" data-index="3"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features -->
+    <main id="main">
+        <section class="section container" id="features">
+            <header class="section-head reveal">
+                <h2>Our support</h2>
+                <p>Huge transport are use at one supply.</p>
+            </header>
+
+            <div class="grid-3">
+                <article class="card reveal">
+                    <div class="card-icon">🚧</div>
+                    <h3>Road Transport</h3>
+                    <p>The process of moving a car from one location to another, often by specialized companies that provide services for individuals relocating or for businesses</p>
+                </article>
+                <article class="card reveal">
+                    <div class="card-icon">🛥️</div>
+                    <h3>Sea Transport</h3>
+                    <p>The movement of goods and passengers by ship and other watercraft over waterways, including oceans and inland waters</p>
+                </article>
+                <article class="card reveal">
+                    <div class="card-icon">🚁</div>
+                    <h3>Air Transport</h3>
+                    <p>Air transportation is the movement of people, animals, and goods through the atmosphere using flying machines such as airplanes, helicopters, and drones.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Gallery -->
+        <section class="section gallery" id="gallery">
+            <div class="container">
+                <header class="section-head reveal">
+                    <h2>Transport list</h2>
+                    <p>Some layout tiles—swap with your work.</p>
+                </header>
+                <div class="masonry">
+                    <img class="reveal" src="images/d.jpg" alt="Gallery image 1" loading="lazy">
+                    <img class="reveal" src="images/b.jpg" alt="Gallery image 2" loading="lazy">
+                    <img class="reveal" src="images/c.jpg" alt="Gallery image 3" loading="lazy">
+                    <img class="reveal" src="images/aa.jpg" alt="Gallery image 4" loading="lazy">
+                    <img class="reveal" src="images/e.jpg" alt="Gallery image 5" loading="lazy">
+                    <img class="reveal" src="images/f.jpg" alt="Gallery image 6" loading="lazy">
+                    <img class="reveal" src="images/gallaey/prabu-panji-3qBv7TbeXew-unsplash.jpg" alt="Gallery image 2" loading="lazy">
+                    <img class="reveal" src="images/gallaey/jonathan-cooper-2GE743btfds-unsplash.jpg" alt="Gallery image 3" loading="lazy">
+                    <img class="reveal" src="images/gallaey/jack-blueberry-RHhcf4hRxLU-unsplash.jpg" alt="Gallery image 4" loading="lazy">
+                    <img class="reveal" src="images/gallaey/chuntung-kam-nvUb5-PxU6w-unsplash.jpg" alt="Gallery image 5" loading="lazy">
+                    <img class="reveal" src="images/gallaey/bildstockru-master-O0gMmU0OUCc-unsplash.jpg" alt="Gallery image 6" loading="lazy">
+                </div>
+            </div>
+        </section>
+
+        <!-- About -->
+        <section class="section container" id="about">
+            <div class="about-wrap reveal">
+                <div>
+                    <h2>About Us</h2>
+                    <p>We craft delightful, performant web experiences. This starter gives you a clean
+                        foundation—customize variables in <code>style.css</code> to match your brand.</p>
+                    <a href="#contact" class="blink" >contact</a>
+                </div>
+                <img src="images/gallaey/tt.png" alt="Creative team working" loading="lazy">
+            </div>
+        </section>
+
+        <!-- Contact -->
+        <section class="section contact" id="contact">
+            <div class="container">
+                <header class="section-head reveal">
+                    <h2>Contact</h2>
+                    <p>Send us a message and we’ll get back to you.</p>
+                </header>
+                <form class="contact-form reveal" action="#" method="post" onsubmit="return false;">
+                    <div class="field">
+                        <label for="name">Name</label>
+                        <input id="name" name="name" required placeholder="Your name" />
+                    </div>
+                    <div class="field">
+                        <label for="email">Email</label>
+                        <input id="email" name="email" type="email" required placeholder="you@example.com" />
+                    </div>
+                    <div class="field full">
+                        <label for="msg">Message</label>
+                        <textarea id="msg" name="message" rows="5" required placeholder="How can we help?"></textarea>
+                    </div>
+                    <button class="btn btn-primary" type="submit">Send</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© <span id="year"></span> Transport All rights reserved.</p>
+            <nav aria-label="Footer">
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+                <a href="#top">Back to top ↑</a>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+
+</html>
